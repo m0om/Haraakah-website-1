@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Haraakah · Saudi Arabia's pioneering corporate experiences agency</title>
 <meta name="description" content="Sport, health, events, team building and workplace spaces. Haraakah creates experiences that bring employees together across Saudi Arabia.">
-<meta name="theme-color" content="#69001A">
-<link rel="icon" href="/media/logos/haraakah-logo.svg">
-<link rel="preload" href="/fonts/aktiv-grotesk-vf.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="/assets/main-BfvHNLg_.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/site-DGjhmyaE.js">
-  <link rel="stylesheet" crossorigin href="/assets/main-GqD0xg6S.css">
-  <link rel="stylesheet" crossorigin href="/assets/base-DIRMxXNh.css">
+<meta name="theme-color" content="#B20D40">
+<link rel="icon" href="./media/logos/haraakah-logo.svg">
+<link rel="preload" href="./fonts/aktiv-grotesk-vf.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/main-BQWTisx4.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/site-ByrTXx4-.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-Cp_Eu4h3.css">
+  <link rel="stylesheet" crossorigin href="./assets/base-D657K7L3.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -19,45 +19,31 @@
 <!-- Loading screen: logo animation, first visit per session only -->
 <div class="loader" id="loader" aria-hidden="true"><div class="loader__logo" id="loaderLogo"></div></div>
 
-<!-- Header: the maroon "tab" that cuts into the hero's top-right corner, as on the current site -->
-<header class="tab" id="tab">
-  <a class="tab__logo" href="#top" aria-label="Haraakah, back to top" data-logo></a>
-  <a class="btn btn--primary btn--sm tab__cta" href="#game">Get in the game</a>
-  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">
-    <span class="menu-btn__label">Menu</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span>
-  </button>
-</header>
-
-<!-- Full-screen menu -->
-<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
-  <div class="menu__panel">
-    <nav class="menu__nav" aria-label="Main">
-      <ol>
-        <li><a href="#top" data-preview="hero-reel"><span class="menu__num">01</span><span class="menu__label">Home</span></a></li>
-        <li><a href="#movers" data-preview="office-workout"><span class="menu__num">02</span><span class="menu__label">The Movers</span></a></li>
-        <li><a href="#experiences" data-preview="tournaments"><span class="menu__num">03</span><span class="menu__label">Experiences</span></a></li>
-        <li><a href="#stories" data-preview="cycling"><span class="menu__num">04</span><span class="menu__label">Success Stories</span></a></li>
-        <li><a href="#champions" data-preview="team-building"><span class="menu__num">05</span><span class="menu__label">Champions</span></a></li>
-        <li><a href="#game" data-preview="custom-experience"><span class="menu__num">06</span><span class="menu__label">Get in the game</span></a></li>
-      </ol>
-    </nav>
-    <div class="menu__preview" id="menuPreview" aria-hidden="true"></div>
-    <div class="menu__foot">
-      <div><span class="menu__k">Say hello</span><a href="mailto:hello@haraakah.com">hello@haraakah.com</a><a href="tel:+966114903922">+966 11 490 3922</a></div>
-      <div><span class="menu__k">Find us</span><span>Faisaliah Tower, 18th floor<br>King Fahad Highway, Riyadh</span></div>
-      <div class="menu__social"><span class="menu__k">Follow the move</span>
-        <a href="https://www.instagram.com/haraakah/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.linkedin.com/company/haraakah-%D8%AD%D8%B1%D9%83%D8%A9" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://www.tiktok.com/@haraakah" target="_blank" rel="noopener">TikTok</a>
-        <a href="https://wa.me/966501696545" target="_blank" rel="noopener">WhatsApp</a>
-      </div>
-    </div>
+<!-- Header: the raspberry tab cut into the hero's top-right corner. Only the logo and the
+     menu icon show; hovering either drops the tab down into a small menu. -->
+<header class="tab at-hero" id="tab">
+  <div class="tab__bar">
+    <a class="tab__logo" href="#top" aria-label="Haraakah, back to top" data-logo></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="tabDrop" aria-label="Menu">
+      <span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
   </div>
-</div>
+  <nav class="tab__drop" id="tabDrop" aria-label="Main">
+    <div class="tab__drop-in">
+      <ol>
+        <li><a href="#movers"><span class="tab__num">01</span>The Movers</a></li>
+        <li><a href="#experiences"><span class="tab__num">02</span>Experiences</a></li>
+        <li><a href="#stories"><span class="tab__num">03</span>Success Stories</a></li>
+        <li><a href="/about.html"><span class="tab__num">04</span>About us</a></li>
+      </ol>
+      <a class="btn btn--primary tab__cta" href="#game">Get in the game <span aria-hidden="true">→</span></a>
+    </div>
+  </nav>
+</header>
 
 <main id="main">
 
-<!-- 1. HERO -->
+<!-- 1. HERO: video, one line, the headline. Nothing else. -->
 <section class="hero" id="top">
   <div class="hero__card" id="heroCard">
     <div class="hero__media" id="heroMedia"></div>
@@ -65,33 +51,30 @@
     <div class="hero__content">
       <p class="hero__kicker">Saudi Arabia's pioneering corporate experiences agency</p>
       <h1 class="display hero__title" id="heroTitle" data-split>Join the move</h1>
-      <div class="hero__row">
-        <ul class="hero__cats" aria-label="Our five experiences" id="heroCats"></ul>
-        <a class="hero__scroll" href="#movers"><span>Scroll</span><i aria-hidden="true"></i></a>
-      </div>
     </div>
+    <a class="hero__scroll" href="#movers" aria-label="Scroll to The Movers"><i aria-hidden="true"></i></a>
   </div>
 </section>
 
-<!-- 2. THE MOVERS (intro + stats) -->
-<section class="movers section light" id="movers">
+<!-- 2. THE MOVERS: one statement, one phrase, the numbers in a row, client logos -->
+<section class="movers section" id="movers">
   <div class="wrap">
-    <p class="eyebrow" style="--dot:var(--raspberry)">The Movers</p>
-    <p class="movers__statement" id="statement">Haraakah is Saudi Arabia's pioneering corporate experiences agency. Workplaces are built on more than desks and deadlines. They're built on happy employees, meaningful connections and experiences worth remembering.</p>
-    <div class="movers__grid">
-      <div class="stats" id="stats"></div>
-      <div class="movers__side">
-        <p class="lead">Our journey started with one simple idea. That's what got us moving in 2020, and we haven't stopped since!</p>
-        <ol class="pillars">
-          <li><span>01</span>Creating experiences that bring employees together</li>
-          <li><span>02</span>Turning boring workdays into memorable moments</li>
-          <li><span>03</span>Making movement, creativity and wellbeing part of every company's DNA</li>
-        </ol>
-        <a class="btn" href="/about.html">Meet the Movers <span aria-hidden="true">→</span></a>
+    <div class="movers__top">
+      <div class="movers__text">
+        <p class="movers__statement" id="statement">Workplaces are built on more than desks and deadlines. They're built on happy employees, meaningful connections and experiences worth remembering.</p>
+        <div class="movers__side">
+          <p class="lead">Haraakah is Saudi Arabia's pioneering corporate experiences agency. We've been moving since 2020, and we haven't stopped since.</p>
+          <a class="btn" href="/about.html">Meet the Movers <span aria-hidden="true">→</span></a>
+        </div>
       </div>
+      <div class="movers__snake" id="snake" aria-hidden="true"></div>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="logo-strip">
+      <p class="logo-strip__k">Trusted by 200+ teams across Saudi Arabia</p>
+      <div class="logo-strip__track" id="logoStrip"></div>
     </div>
   </div>
-  <div class="snake-strip" aria-hidden="true"><div class="snake-strip__track" id="snakeTrack"></div></div>
 </section>
 
 <!-- 3. EXPERIENCES -->
@@ -99,79 +82,63 @@
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <p class="eyebrow">Our experiences</p>
         <h2 class="h1" data-split>One partner.<br>Five experiences.</h2>
       </div>
       <p class="sec-head__text">Pick an experience to see what's inside. Each one is planned, produced and run by Haraakah, from the first idea to the final whistle.</p>
     </div>
-    <div class="exp__cards" id="expCards" role="tablist" aria-label="Experiences"></div>
-    <div class="exp__panel" id="expPanel" role="tabpanel" hidden></div>
+    <div class="exp__bar" id="expBar" hidden></div>
+    <div class="exp__cards" id="expCards"></div>
+    <div class="exp__panel" id="expPanel" hidden></div>
   </div>
 </section>
 
 <!-- 4. SUCCESS STORIES -->
-<section class="stories section light" id="stories">
+<section class="stories section" id="stories">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <p class="eyebrow" style="--dot:var(--raspberry)">Success stories</p>
         <h2 class="h1" data-split>Moves we're<br>proud of.</h2>
       </div>
-      <p class="sec-head__text">Five folders, one for each experience. Hover a folder to see who we moved, then open a client to read what we did together.</p>
+      <p class="sec-head__text">One folder for each experience. Open one to see who we moved, then choose a client to read their story.</p>
     </div>
     <div class="folders" id="folders"></div>
   </div>
 </section>
 
-<!-- 5. CHAMPIONS -->
-<section class="champs section" id="champions">
-  <div class="wrap sec-head">
-    <div>
-      <p class="eyebrow">Our champions</p>
-      <h2 class="h1" data-split>200+ teams<br>already moving.</h2>
-    </div>
-    <p class="sec-head__text">From banks and consultancies to giga-projects and hospitals, these are some of the companies that got in the game with us.</p>
-  </div>
-  <div class="marquee" id="marquee" aria-label="Client logos"></div>
-</section>
-
-<!-- 6. GET IN THE GAME -->
+<!-- 5. GET IN THE GAME -->
 <section class="game section dark" id="game">
-  <svg class="game__wave" id="gameWave" aria-hidden="true" preserveAspectRatio="none"></svg>
-  <div class="wrap">
-    <h2 class="display game__title" data-split>Get in the game</h2>
-    <div class="game__grid">
-      <div class="game__intro">
-        <p class="lead">Tell us which experience you're after and a few details. We'll come back with ideas, a game plan and a proposal.</p>
-        <dl class="contact-list">
-          <div><dt>Email</dt><dd><a href="mailto:hello@haraakah.com">hello@haraakah.com</a></dd></div>
-          <div><dt>Phone</dt><dd><a href="tel:+966114903922">+966 11 490 3922</a></dd></div>
-          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/966501696545" target="_blank" rel="noopener">+966 50 169 6545</a></dd></div>
-          <div><dt>Office</dt><dd>Faisaliah Tower, 18th floor<br>King Fahad Highway, Olaya District<br>Riyadh 11524, Saudi Arabia</dd></div>
-        </dl>
-      </div>
-      <form class="form" id="gameForm" novalidate>
-        <fieldset class="form__cats">
-          <legend>Which experience?</legend>
-          <div id="formCats"></div>
-        </fieldset>
-        <div class="form__picked" id="formPicked" hidden><span class="form__k">You're interested in</span><div id="formPickedList"></div></div>
-        <div class="form__row">
-          <label class="field"><span>Name *</span><input name="name" autocomplete="name" required></label>
-          <label class="field"><span>Company</span><input name="company" autocomplete="organization"></label>
-        </div>
-        <div class="form__row">
-          <label class="field"><span>Company email *</span><input name="email" type="email" autocomplete="email" required></label>
-          <label class="field"><span>Phone *</span><input name="phone" type="tel" autocomplete="tel" placeholder="+966" required></label>
-        </div>
-        <label class="field"><span>Tell us more</span><textarea name="message" rows="3" placeholder="Team size, cities, dates, anything that helps"></textarea></label>
-        <div class="form__submit">
-          <button class="btn btn--primary btn--lg" type="submit">Send request <span aria-hidden="true">→</span></button>
-          <p class="small form__note">Prototype: nothing is sent yet.</p>
-        </div>
-        <p class="form__status" id="formStatus" role="status"></p>
-      </form>
+  <div class="wrap game__grid">
+    <div class="game__intro">
+      <h2 class="h1 game__title" data-split>Get in<br>the game</h2>
+      <p class="lead">Tell us which experience you're after. We'll come back with ideas, a game plan and a proposal.</p>
+      <dl class="contact-list">
+        <div><dt>Email</dt><dd><a href="mailto:hello@haraakah.com">hello@haraakah.com</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+966114903922">+966 11 490 3922</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/966501696545" target="_blank" rel="noopener">+966 50 169 6545</a></dd></div>
+        <div><dt>Office</dt><dd>Faisaliah Tower, 18th floor, King Fahad Highway, Riyadh</dd></div>
+      </dl>
     </div>
+    <form class="form" id="gameForm" novalidate>
+      <fieldset>
+        <legend>Which experience?</legend>
+        <div class="pills" id="formCats"></div>
+      </fieldset>
+      <div class="form__picked" id="formPicked" hidden><span class="form__k">You're interested in</span><div id="formPickedList"></div></div>
+      <div class="form__row">
+        <label class="field"><span>Name *</span><input name="name" autocomplete="name" required></label>
+        <label class="field"><span>Company</span><input name="company" autocomplete="organization"></label>
+      </div>
+      <div class="form__row">
+        <label class="field"><span>Company email *</span><input name="email" type="email" autocomplete="email" required></label>
+        <label class="field"><span>Phone *</span><input name="phone" type="tel" autocomplete="tel" placeholder="+966" required></label>
+      </div>
+      <label class="field"><span>Tell us more</span><textarea name="message" rows="3" placeholder="Team size, cities, dates, anything that helps"></textarea></label>
+      <div class="form__submit">
+        <button class="btn btn--primary btn--lg" type="submit">Send request <span aria-hidden="true">→</span></button>
+        <p class="small form__note">Prototype: nothing is sent yet.</p>
+      </div>
+      <p class="form__status" id="formStatus" role="status"></p>
+    </form>
   </div>
 </section>
 </main>
@@ -180,15 +147,10 @@
   <div class="wrap footer__grid">
     <a class="footer__logo" href="#top" aria-label="Haraakah, back to top" data-logo></a>
     <nav class="footer__nav" aria-label="Footer">
-      <a href="#movers">The Movers</a><a href="#experiences">Experiences</a><a href="#stories">Success Stories</a><a href="#champions">Champions</a>
+      <a href="#movers">The Movers</a><a href="#experiences">Experiences</a><a href="#stories">Success Stories</a><a href="#game">Contact</a>
       <a href="https://www.dropbox.com/scl/fi/3s111ivo4n33z0pyaiib9/Haraakah-Company-Profile.pdf?rlkey=kun0yx166z1xultey6blmk4yk&amp;e=1&amp;dl=0" target="_blank" rel="noopener">Company profile</a>
     </nav>
-    <nav class="footer__nav" aria-label="Social">
-      <a href="https://www.instagram.com/haraakah/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.linkedin.com/company/haraakah-%D8%AD%D8%B1%D9%83%D8%A9" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://www.tiktok.com/@haraakah" target="_blank" rel="noopener">TikTok</a>
-      <a href="https://wa.me/966501696545" target="_blank" rel="noopener">WhatsApp</a>
-    </nav>
+    <div class="socials" data-socials></div>
   </div>
   <div class="wrap footer__base small">
     <span>© 2026 Move with us Co. Ltd</span>
@@ -196,10 +158,13 @@
   </div>
 </footer>
 
-<!-- Case-study "paper" sheet -->
+<!-- Case-study sheet: the client's folder opens into a paper -->
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
   <div class="sheet__backdrop" data-close></div>
-  <article class="sheet__paper" id="sheetPaper" tabindex="-1"></article>
+  <div class="sheet__stage" id="sheetStage">
+    <div class="sheet__folder" id="sheetFolder"></div>
+    <article class="sheet__paper" id="sheetPaper" tabindex="-1"></article>
+  </div>
 </div>
 
 </body>
