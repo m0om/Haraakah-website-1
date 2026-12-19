@@ -8,12 +8,12 @@
 <meta name="theme-color" content="#B20D40">
 <link rel="icon" href="./media/logos/haraakah-logo.svg">
 <link rel="preload" href="./fonts/aktiv-grotesk-vf.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="./assets/about-D8wJvI3P.js"></script>
+  <script type="module" crossorigin src="./assets/about-Chjx8ZuS.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/site-DSix4o0q.js">
-  <link rel="modulepreload" crossorigin href="./assets/intro-C8ZeRmcs.js">
+  <link rel="modulepreload" crossorigin href="./assets/intro-F9xU6IT8.js">
   <link rel="stylesheet" crossorigin href="./assets/site-D657K7L3.css">
   <link rel="stylesheet" crossorigin href="./assets/intro-Cp_Eu4h3.css">
-  <link rel="stylesheet" crossorigin href="./assets/about-Dd_sKUrK.css">
+  <link rel="stylesheet" crossorigin href="./assets/about-BCxZ7INr.css">
 </head>
 <body class="page-about">
 <a class="skip" href="#main">Skip to content</a>
@@ -87,19 +87,28 @@
   </div>
 </section>
 
-<!-- 4. MISSION + VISION: the brand snake draws the journey (mission), its end floods into the destination (vision) -->
+<!-- 4. MISSION + VISION: an energy bar charges up (mission), then bursts into the vision -->
 <section class="mv" id="mv">
   <div class="mv__pin">
-    <div class="wrap mv__grid">
+    <div class="wrap mv__in">
       <div class="mv__copy">
         <h2 class="mv__k">Our mission</h2>
         <p class="mv__text" id="mvMission">To inject fresh energy into the workplace by creating experiences and spaces that bring people together, get them moving and make work more enjoyable.</p>
       </div>
-      <div class="mv__road" id="mvRoad" aria-hidden="true"></div>
+      <div class="mv__meter" id="mvMeter">
+        <div class="mv__meter-top"><span>Workplace energy</span><span class="mv__pct" id="mvPct">0%</span></div>
+        <div class="mv__bar" id="mvBar"><i class="mv__fill" id="mvFill"></i></div>
+        <ol class="mv__stops">
+          <li style="--at: 33.3%">Bring people together</li>
+          <li style="--at: 66.6%">Get them moving</li>
+          <li style="--at: 100%">Make work more enjoyable</li>
+        </ol>
+      </div>
     </div>
     <div class="mv__flood" id="mvFlood">
       <div class="wrap mv__dest">
         <h2 class="mv__k">Our vision</h2>
+        <p class="mv__monday"><span class="mv__ugh">Ugh, Monday.</span><span class="mv__yay">Finally, Monday!</span></p>
         <p class="mv__vision">To redefine the workplace as a place people <em>look forward to</em> being part of.</p>
       </div>
     </div>
